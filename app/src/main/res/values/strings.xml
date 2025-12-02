@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Minhas Receitas</string>
+    <string name="action_settings">Settings</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">Receitas</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="add_recipe">add recipe</string>
+
+    <string name="title_new_recipe">Nova Receita</string>
+
+    <string name="label_name_recipe">Nome da Receita</string>
+    <string name="label_empty_recipes">Ops, não encontramos nenhuma receita</string>
+    <string name="edit_recipe">edit recipe</string>
+    <string name="remove_recipe">remove recipe</string>
+    <string name="label_ingredients">Ingredientes</string>
+    <string name="label_prepare_mode">Modo de Preparo</string>
+    <string name="label_new_ingredient">New Ingredient</string>
+    <string name="label_item_description">Item Description</string>
+    <string name="label_new_prepare_mode">New Prepare Mode</string>
+    <string name="second_fragment_label">Second Fragment</string>
+
+</resources>
