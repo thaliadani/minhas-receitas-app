@@ -1,147 +1,58 @@
-## 🍳 Minhas Receitas App
+# 🍳 Minhas Receitas
 
-Este repositório contém o código-fonte de um aplicativo ou sistema de gerenciamento de **Receitas**, focado na organização pessoal de pratos, ingredientes e modos de preparo.
+Bem-vindo ao **Minhas Receitas**, um aplicativo Android desenvolvido para ajudar você a organizar suas receitas favoritas, ingredientes e modos de preparo de forma simples e eficiente.
 
-----------
+## ✨ Funcionalidades
 
-### ✨ Visão Geral do Projeto
+- 📋 **Listagem de Receitas:** Visualize todas as suas receitas cadastradas.
+- ➕ **Adicionar Receita:** Cadastre novas receitas com nome e tempo de preparo.
+- 🥗 **Gestão de Ingredientes:** Adicione, atualize e remova ingredientes de cada receita.
+- 👨‍🍳 **Modo de Preparo:** Gerencie os passos detalhados para a execução do prato.
+- 🔄 **Estado em Tempo Real:** Interface reativa que reflete as mudanças instantaneamente.
 
-O **Minhas Receitas App** é projetado para:
+## 🏗️ Arquitetura do Projeto
 
--   **Organização de Receitas:** Permitir que o usuário cadastre, visualize e gerencie suas receitas favoritas e criações culinárias.
-    
--   **Acesso Rápido:** Fornecer uma interface intuitiva para encontrar informações essenciais como ingredientes e passos de preparo.
-    
--   **[Insira uma Característica Chave Específica se Souber: Ex: Persistência de Dados, Busca, Tags, etc.]** (Baseado na estrutura de um projeto genérico de "receitas").
-    
+O projeto segue os princípios da **Clean Architecture**, garantindo separação de conceitos e facilidade de manutenção:
 
-----------
+- **Presentation:** Gerenciamento de UI com `ViewModels` utilizando `LiveData` e `SharedFlow`.
+- **Domain:** Contém as regras de negócio puras, modelos de domínio e `UseCases` (Casos de Uso).
+- **Data:** Implementação dos repositórios e acesso a dados via Room Database.
 
-### ⚙️ Tecnologias Utilizadas
+## 🚀 Tecnologias Utilizadas
 
-A stack tecnológica principal utilizada neste projeto é:
+- 🟢 **Kotlin:** Linguagem principal do projeto.
+- 🏛️ **Architecture Components:** ViewModel, LiveData, Flow e Coroutines.
+- 💾 **Room Database:** Persistência de dados local.
+- 💉 **Dependency Injection:** Padrão Factory para injeção manual de dependências nos ViewModels.
+- 🗺️ **Mappers:** Conversão entre modelos de dados, domínio e UI.
 
-**Categoria**
+## 📁 Estrutura de Pastas Principal
 
-**Tecnologia/Linguagem**
-
-**Observações**
-
-**Frontend**
-
-[Inserir Tecnologia: Ex: React, Vue.js, HTML/CSS/JS Puro]
-
-Responsável pela interface do usuário.
-
-**Backend**
-
-[Inserir Tecnologia: Ex: Node.js, Python, PHP, etc.]
-
-(Se for uma aplicação completa)
-
-**Banco de Dados**
-
-[Inserir Tecnologia: Ex: SQLite, MySQL, MongoDB]
-
-(Se houver persistência de dados)
-
-_(**Nota:** Se você souber a tecnologia exata (ex: React, Java, C#), substitua o _placeholder_.)_
-
-----------
-
-### 🚀 Começando
-
-Siga estas instruções para configurar e rodar o projeto localmente.
-
-#### Pré-requisitos
-
-Certifique-se de ter as seguintes ferramentas instaladas:
-
--   [Ferramenta 1: Ex: Node.js, Python, JDK] (Versão recomendada)
-    
--   [Ferramenta 2: Ex: npm/yarn, pip, Maven]
-    
-
-#### Instalação
-
-1.  **Clone o repositório:**
-    
-    Bash
-    
-    ```
-    git clone https://github.com/thaliadani/minhas-receitas-app.git
-    
-    ```
-    
-2.  **Navegue até o diretório do projeto:**
-    
-    Bash
-    
-    ```
-    cd minhas-receitas-app
-    
-    ```
-    
-3.  **Instale as dependências:**
-    
-    Bash
-    
-    ```
-    # Se for Node.js
-    npm install
-    # Ou 'yarn install'
-    
-    ```
-    
-    Bash
-    
-    ```
-    # Se for Python (e tiver um requirements.txt)
-    pip install -r requirements.txt
-    
-    ```
-    
-    _(Ajuste o comando de instalação conforme a tecnologia principal.)_
-    
-4.  **Execute a aplicação:**
-    
-    Bash
-    
-    ```
-    # Comando de execução: Ex: npm start, python app.py, etc.
-    npm start
-    
-    ```
-    
-
-----------
-
-### 🛠 Estrutura do Projeto
-
-A estrutura de pastas segue uma convenção moderna para aplicativos:
-
-```
-minhas-receitas-app/
-├── src/                      # Código-fonte da aplicação (Componentes, Views, Lógica)
-├── public/                   # Arquivos estáticos (HTML, assets, imagens, etc.)
-├── package.json              # (Ou similar) Lista de dependências e scripts de build
-├── README.md                 # Este arquivo
-└── [Outros Arquivos de Configuração]
-
+```text
+br.dani.minhasreceitas
+├── data          # Repositórios e Banco de Dados
+├── domain        # Modelos de Domínio e Casos de Uso
+└── presentation  # ViewModels e Mapeadores de UI
 ```
 
-----------
+## 🛠️ Como Executar
 
-### 🤝 Contribuição
+1. Clone este repositório.
+2. Abra o projeto no **Android Studio**.
+3. Sincronize o Gradle.
+4. Execute o app em um emulador ou dispositivo físico com API 21+.
 
-Ficamos felizes em receber contribuições! Para fazer melhorias no projeto, siga estes passos:
+---
 
-1.  Faça um _Fork_ do Projeto.
-    
-2.  Crie uma _Branch_ para sua _Feature_ (`git checkout -b feature/minha-nova-feature`).
-    
-3.  Faça o _Commit_ das suas alterações (`git commit -m 'feat: Adiciona nova funcionalidade de busca'`).
-    
-4.  Faça o _Push_ para a _Branch_ (`git push origin feature/minha-nova-feature`).
-    
-5.  Abra um **Pull Request**.
+## 📝 Melhorias Futuras Sugeridas
+
+Com base no código atual, algumas implementações interessantes seriam:
+- [ ] Adicionar Hilt ou Koin para Injeção de Dependências automática.
+- [ ] Implementar testes unitários para os `UseCases`.
+- [ ] Adicionar suporte a fotos das receitas.
+
+---
+
+Desenvolvido com ❤️ por Dani
+
+*Este projeto é um exemplo de aplicação de boas práticas em desenvolvimento Android moderno.*
